@@ -1,1 +1,10 @@
-IyBtdXNlLXNwYWNlLWJsdWVwcmludHMKCk11c2XjgIznqbrplpPol43lnJbluqvjgI3nmoTol43lnJblrZjmlL4gcmVwb+OAguavj+S7veiXjeWcluaYr+S4gOWAi+izh+aWmeWkvu+8jOWFp+WQq+S4gOS7vSBgUkVBRE1FLm1kYO+8iOiXjeWcluS4u+aqlO+8ieiIh+WFtumZhOaqlO+8m+iXjeWcluW6q+epuumWk+S7pSByYXcg6YCj57WQ6K6A5Y+W5YWo5paH44CCCgojIyDol43lnJbntKLlvJUKCuebruWJjeWwmueEoeiXjeWcluOAguesrOS4gOS7veiXjeWcluS4iuaetuW+jO+8jOacg+WcqOatpOWIl+WHuuWQjeeoseiIh+abtOaWsOaXpeacn+OAggoKfCDol43lnJYgfCDos4fmlpnlpL4gfCDmm7TmlrDml6XmnJ8gfAp8LS0tfC0tLXwtLS18Cg==
+# muse-space-blueprints
+
+Muse「空間藍圖庫」的藍圖存放 repo。每份藍圖是一個資料夾，內含一份 `README.md`（藍圖主檔）與其附檔；藍圖庫空間以 raw 連結讀取全文。
+
+## 藍圖索引
+
+目前尚無藍圖。第一份藍圖上架後，會在此列出名稱與更新日期。
+
+| 藍圖 | 資料夾 | 更新日期 |
+|---|---|---|
